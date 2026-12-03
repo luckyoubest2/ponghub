@@ -6152,22 +6152,6 @@
       "https://luckyoubest.synology.me:21": [
         {
           "online": "none",
-          "time": "2026-11-02T13:11:17Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-02T22:26:02Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-03T03:37:57Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-03T11:40:48Z"
-        },
-        {
-          "online": "none",
           "time": "2026-11-03T19:11:57Z"
         },
         {
@@ -6541,25 +6525,13 @@
         {
           "online": "none",
           "time": "2026-12-02T12:55:20Z"
+        },
+        {
+          "online": "none",
+          "time": "2026-12-03T15:39:31Z"
         }
       ],
       "https://luckyoubest.synology.me:32400": [
-        {
-          "online": "none",
-          "time": "2026-11-02T13:11:18Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-02T22:26:03Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-03T03:37:59Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-03T11:40:49Z"
-        },
         {
           "online": "none",
           "time": "2026-11-03T19:11:58Z"
@@ -6935,25 +6907,13 @@
         {
           "online": "none",
           "time": "2026-12-02T12:55:21Z"
+        },
+        {
+          "online": "none",
+          "time": "2026-12-03T15:39:35Z"
         }
       ],
       "https://luckyoubest.synology.me:5001": [
-        {
-          "online": "none",
-          "time": "2026-11-02T13:11:07Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-02T22:25:52Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-03T03:37:47Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-03T11:40:38Z"
-        },
         {
           "online": "none",
           "time": "2026-11-03T19:11:47Z"
@@ -7329,25 +7289,13 @@
         {
           "online": "none",
           "time": "2026-12-02T12:55:10Z"
+        },
+        {
+          "online": "none",
+          "time": "2026-12-03T15:39:21Z"
         }
       ],
       "https://luckyoubest.synology.me:5230": [
-        {
-          "online": "none",
-          "time": "2026-11-02T13:11:28Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-02T22:26:13Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-03T03:38:09Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-03T11:40:59Z"
-        },
         {
           "online": "none",
           "time": "2026-11-03T19:12:08Z"
@@ -7723,25 +7671,13 @@
         {
           "online": "none",
           "time": "2026-12-02T12:55:31Z"
+        },
+        {
+          "online": "none",
+          "time": "2026-12-03T15:39:45Z"
         }
       ],
       "https://luckyoubest.synology.me:84": [
-        {
-          "online": "all",
-          "time": "2026-11-02T13:11:18Z"
-        },
-        {
-          "online": "all",
-          "time": "2026-11-02T22:26:03Z"
-        },
-        {
-          "online": "all",
-          "time": "2026-11-03T03:37:57Z"
-        },
-        {
-          "online": "all",
-          "time": "2026-11-03T11:40:48Z"
-        },
         {
           "online": "all",
           "time": "2026-11-03T19:11:57Z"
@@ -8117,26 +8053,14 @@
         {
           "online": "all",
           "time": "2026-12-02T12:55:20Z"
+        },
+        {
+          "online": "all",
+          "time": "2026-12-03T15:39:32Z"
         }
       ]
     },
     "service_history": [
-      {
-        "online": "part",
-        "time": "2026-11-02T13:11:07Z"
-      },
-      {
-        "online": "part",
-        "time": "2026-11-02T22:25:52Z"
-      },
-      {
-        "online": "part",
-        "time": "2026-11-03T03:37:47Z"
-      },
-      {
-        "online": "part",
-        "time": "2026-11-03T11:40:38Z"
-      },
       {
         "online": "part",
         "time": "2026-11-03T19:11:47Z"
@@ -8512,6 +8436,10 @@
       {
         "online": "part",
         "time": "2026-12-02T12:55:10Z"
+      },
+      {
+        "online": "part",
+        "time": "2026-12-03T15:39:21Z"
       }
     ]
   }
