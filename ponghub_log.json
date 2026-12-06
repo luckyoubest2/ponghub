@@ -6152,10 +6152,6 @@
       "https://luckyoubest.synology.me:21": [
         {
           "online": "none",
-          "time": "2026-11-06T03:33:01Z"
-        },
-        {
-          "online": "none",
           "time": "2026-11-06T11:52:33Z"
         },
         {
@@ -6521,13 +6517,13 @@
         {
           "online": "none",
           "time": "2026-12-05T23:53:16Z"
+        },
+        {
+          "online": "none",
+          "time": "2026-12-06T06:13:36Z"
         }
       ],
       "https://luckyoubest.synology.me:32400": [
-        {
-          "online": "none",
-          "time": "2026-11-06T03:33:03Z"
-        },
         {
           "online": "none",
           "time": "2026-11-06T11:52:38Z"
@@ -6895,13 +6891,13 @@
         {
           "online": "none",
           "time": "2026-12-05T23:53:17Z"
+        },
+        {
+          "online": "none",
+          "time": "2026-12-06T06:13:40Z"
         }
       ],
       "https://luckyoubest.synology.me:5001": [
-        {
-          "online": "none",
-          "time": "2026-11-06T03:32:51Z"
-        },
         {
           "online": "none",
           "time": "2026-11-06T11:52:23Z"
@@ -7269,13 +7265,13 @@
         {
           "online": "none",
           "time": "2026-12-05T23:53:06Z"
+        },
+        {
+          "online": "none",
+          "time": "2026-12-06T06:13:26Z"
         }
       ],
       "https://luckyoubest.synology.me:5230": [
-        {
-          "online": "none",
-          "time": "2026-11-06T03:33:13Z"
-        },
         {
           "online": "none",
           "time": "2026-11-06T11:52:48Z"
@@ -7643,13 +7639,13 @@
         {
           "online": "none",
           "time": "2026-12-05T23:53:27Z"
+        },
+        {
+          "online": "none",
+          "time": "2026-12-06T06:13:50Z"
         }
       ],
       "https://luckyoubest.synology.me:84": [
-        {
-          "online": "all",
-          "time": "2026-11-06T03:33:02Z"
-        },
         {
           "online": "all",
           "time": "2026-11-06T11:52:35Z"
@@ -8017,14 +8013,14 @@
         {
           "online": "all",
           "time": "2026-12-05T23:53:16Z"
+        },
+        {
+          "online": "all",
+          "time": "2026-12-06T06:13:38Z"
         }
       ]
     },
     "service_history": [
-      {
-        "online": "part",
-        "time": "2026-11-06T03:32:51Z"
-      },
       {
         "online": "part",
         "time": "2026-11-06T11:52:23Z"
@@ -8392,6 +8388,10 @@
       {
         "online": "part",
         "time": "2026-12-05T23:53:06Z"
+      },
+      {
+        "online": "part",
+        "time": "2026-12-06T06:13:26Z"
       }
     ]
   }
