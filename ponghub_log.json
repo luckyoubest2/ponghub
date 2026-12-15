@@ -6152,18 +6152,6 @@
       "https://luckyoubest.synology.me:21": [
         {
           "online": "none",
-          "time": "2026-11-14T20:28:31Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-15T00:08:34Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-15T06:58:44Z"
-        },
-        {
-          "online": "none",
           "time": "2026-11-15T14:39:39Z"
         },
         {
@@ -6457,21 +6445,13 @@
         {
           "online": "none",
           "time": "2026-12-14T16:08:01Z"
+        },
+        {
+          "online": "none",
+          "time": "2026-12-15T12:55:44Z"
         }
       ],
       "https://luckyoubest.synology.me:32400": [
-        {
-          "online": "none",
-          "time": "2026-11-14T20:28:32Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-15T00:08:35Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-15T06:58:45Z"
-        },
         {
           "online": "none",
           "time": "2026-11-15T14:39:42Z"
@@ -6767,21 +6747,13 @@
         {
           "online": "none",
           "time": "2026-12-14T16:08:02Z"
+        },
+        {
+          "online": "none",
+          "time": "2026-12-15T12:55:46Z"
         }
       ],
       "https://luckyoubest.synology.me:5001": [
-        {
-          "online": "none",
-          "time": "2026-11-14T20:28:21Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-15T00:08:24Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-15T06:58:34Z"
-        },
         {
           "online": "none",
           "time": "2026-11-15T14:39:29Z"
@@ -7077,21 +7049,13 @@
         {
           "online": "none",
           "time": "2026-12-14T16:07:51Z"
+        },
+        {
+          "online": "none",
+          "time": "2026-12-15T12:55:34Z"
         }
       ],
       "https://luckyoubest.synology.me:5230": [
-        {
-          "online": "none",
-          "time": "2026-11-14T20:28:42Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-15T00:08:45Z"
-        },
-        {
-          "online": "none",
-          "time": "2026-11-15T06:58:55Z"
-        },
         {
           "online": "none",
           "time": "2026-11-15T14:39:52Z"
@@ -7387,21 +7351,13 @@
         {
           "online": "none",
           "time": "2026-12-14T16:08:12Z"
+        },
+        {
+          "online": "none",
+          "time": "2026-12-15T12:55:56Z"
         }
       ],
       "https://luckyoubest.synology.me:84": [
-        {
-          "online": "all",
-          "time": "2026-11-14T20:28:31Z"
-        },
-        {
-          "online": "all",
-          "time": "2026-11-15T00:08:34Z"
-        },
-        {
-          "online": "all",
-          "time": "2026-11-15T06:58:44Z"
-        },
         {
           "online": "all",
           "time": "2026-11-15T14:39:40Z"
@@ -7697,22 +7653,14 @@
         {
           "online": "all",
           "time": "2026-12-14T16:08:01Z"
+        },
+        {
+          "online": "all",
+          "time": "2026-12-15T12:55:45Z"
         }
       ]
     },
     "service_history": [
-      {
-        "online": "part",
-        "time": "2026-11-14T20:28:21Z"
-      },
-      {
-        "online": "part",
-        "time": "2026-11-15T00:08:24Z"
-      },
-      {
-        "online": "part",
-        "time": "2026-11-15T06:58:34Z"
-      },
       {
         "online": "part",
         "time": "2026-11-15T14:39:29Z"
@@ -8008,6 +7956,10 @@
       {
         "online": "part",
         "time": "2026-12-14T16:07:51Z"
+      },
+      {
+        "online": "part",
+        "time": "2026-12-15T12:55:34Z"
       }
     ]
   }
